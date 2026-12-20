@@ -1,6 +1,6 @@
 import os
 
-LINE = 'Whisk peanut butter, chili crisp, and a splash of hot noodle water into the broth; crown with a jammy egg — instant noodles become a silky, spicy ramen-bar bowl.'
+LINE = 'Whisk peanut butter, chili crisp and a splash of hot noodle water into the seasoning; top with a jammy egg and scallions — instant noodles, suddenly a silky, spicy ramen-bar bowl.'
 
 MAX_CHARS = 180
 
