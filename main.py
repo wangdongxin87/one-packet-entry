@@ -1,16 +1,21 @@
 import os
 
 LINE = (
-    "Whisk a spoon of peanut butter and chili crisp into the hot broth, "
-    "then crown it with a jammy egg — suddenly it's a silky, spicy ramen-bar bowl."
+    "Whisk peanut butter, chili crisp and a splash of hot noodle water into "
+    "the broth, crown with a jammy egg — instant noodles, suddenly a silky, spicy ramen-bar bowl."
 )
 
 
+MAX_CHARS = 180
+
+
 def main() -> None:
+    line = " ".join(LINE.split())
+    assert 0 < len(line) <= MAX_CHARS, f"line is {len(line)} chars, limit {MAX_CHARS}"
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as fh:
-        fh.write(LINE)
+        fh.write(line)
 
 
 if __name__ == "__main__":
